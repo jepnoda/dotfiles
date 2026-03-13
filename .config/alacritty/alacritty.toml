@@ -14,3 +14,8 @@ family = "JetBrainsMono Nerd Font"
 
 [selection]
 save_to_clipboard = true
+
+[keyboard]
+bindings = [
+  { key = "N", mods = "Control|Shift", action = "CreateNewWindow" }
+]

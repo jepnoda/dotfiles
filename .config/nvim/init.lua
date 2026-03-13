@@ -1,5 +1,5 @@
 require("config.lazy")
-
+require("config.keymaps")
 -- colorscheme with transparent background (inherits from Alacritty)
 vim.opt.termguicolors = true
 vim.opt.background = "dark"
